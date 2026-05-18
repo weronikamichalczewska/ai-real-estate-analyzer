@@ -1,0 +1,50 @@
+# Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# Database
+sqlalchemy[asyncio]==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# Redis & Celery
+redis==5.0.4
+celery==5.4.0
+celery[redis]==5.4.0
+
+# Config
+pydantic-settings==2.2.1
+python-dotenv==1.0.1
+
+# Scraping
+playwright==1.44.0
+beautifulsoup4==4.12.3
+lxml==5.2.2
+httpx==0.27.0
+fake-useragent==1.5.1
+aiohttp==3.9.5
+tenacity==8.3.0
+
+# AI / ML
+scikit-learn==1.5.0
+numpy==1.26.4
+scipy==1.13.0
+
+# API utilities
+python-multipart==0.0.9
+slowapi==0.1.9
+fastapi-cache2==0.2.1
+
+# Testing
+pytest==8.2.1
+pytest-asyncio==0.23.7
+httpx==0.27.0
+pytest-mock==3.14.0
+
+# Logging
+structlog==24.2.0
+
+# Utilities
+python-slugify==8.0.4
+Pillow==10.3.0
